@@ -1,0 +1,10 @@
+{
+  "id": "org.yvesvuitton.streams",
+  "version": "1.0.0",
+  "name": "YvesVuitton Streams",
+  "description": "1080p & 4K Streams",
+  "resources": ["stream"],
+  "types": ["movie", "series"],
+  "idPrefixes": ["tt"],
+  "catalogs": []
+}
